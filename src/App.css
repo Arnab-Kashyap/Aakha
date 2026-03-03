@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .navbar {
+    width: 100%;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 24px;
+    align-items: center;
+  }
+  
+  .nav-logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1a237e; /* Deep blue to match AAশা logo */
+  }
+  
+  .nav-links a {
+    margin-left: 24px;
+    font-weight: 500;
+    color: #475569;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: #1a237e; /* Deep blue hover instead of MindCare blue */
+  }
+  
+  .page-container {
+    padding-top: 80px; /* navbar height */
+    padding-left: 16px;
+    padding-right: 16px;
+    min-height: 100vh;
+  }
+
+  /* Hero section with AAশা background image */
+  .hero-section {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+    background-image: url('./assets/hero-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Primary action button - deep blue replacing MindCare gradient */
+  .btn-primary {
+    background: #1a237e;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .btn-primary:hover {
+    background: #283593;
+  }
